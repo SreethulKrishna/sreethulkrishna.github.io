@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090d18" />
+  <meta name="description" content="Sreethul Krishna — Python and Django developer building scalable HRMS, CRM, integrations, and open-source tools." />
+  <meta property="og:title" content="Sreethul Krishna — Python, Django & HTMX Developer" />
+  <meta property="og:description" content="Building practical software, reliable integrations, and open-source tools." />
+  <meta property="og:type" content="website" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="author" content="Sreethul Krishna" />
+  <meta name="keywords" content="Sreethul Krishna, Python developer, Django developer, HTMX, Horilla HRMS, Horilla CRM, biometric integration, Django REST Framework, Kozhikode, Kerala" />
+  <meta property="og:site_name" content="Sreethul Krishna" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Sreethul Krishna — Python, Django & HTMX Developer" />
+  <meta name="twitter:description" content="Building practical software, reliable integrations, and open-source tools." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090d18'/%3E%3Ctext x='32' y='42' font-size='28' font-family='monospace' font-weight='700' text-anchor='middle' fill='%2375f0c2'%3ESK%3C/text%3E%3C/svg%3E" />
+  <link rel="canonical" href="https://sreethulkrishna.github.io/" />
+  <meta property="og:url" content="https://sreethulkrishna.github.io/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sreethul Krishna",
+    "jobTitle": "Python Developer",
+    "description": "Python and Django developer building HRMS and CRM platforms, biometric integrations, and open-source tools.",
+    "worksFor": { "@type": "Organization", "name": "Cybrosys Technologies" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Kozhikode", "addressRegion": "Kerala", "addressCountry": "IN" },
+    "knowsAbout": ["Python", "Django", "HTMX", "Django REST Framework", "PostgreSQL", "LDAP", "Biometric integration", "API testing", "Burp Suite"],
+    "sameAs": [
+      "https://github.com/SreethulKrishna",
+      "https://www.linkedin.com/in/sreethul-krishna-6a470b227/",
+      "https://stackoverflow.com/users/21952259/sreethul",
+      "https://pypi.org/user/Sreethul24/"
+    ]
+  }
+  </script>
+  <title>Sreethul Krishna | Python, Django & HTMX Developer</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#090d18',
+            panel: '#101827',
+            line: '#243247',
+            mint: '#75f0c2',
+            sky: '#80bfff'
+          },
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', 'monospace']
+          },
+          boxShadow: {
+            glow: '0 0 60px rgba(117,240,194,.10)'
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { background: #090d18; }
+    .grid-bg {
+      background-image: linear-gradient(rgba(128,191,255,.045) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(128,191,255,.045) 1px, transparent 1px);
+      background-size: 46px 46px;
+      mask-image: linear-gradient(to bottom, black, transparent 88%);
+    }
+    .gradient-text {
+      background: linear-gradient(100deg, #f5f8ff 10%, #75f0c2 65%, #80bfff 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .glass { background: rgba(16,24,39,.72); backdrop-filter: blur(16px); }
+    .card { border: 1px solid #243247; background: linear-gradient(145deg, rgba(19,30,47,.92), rgba(12,19,32,.94)); }
+    .card:hover { border-color: rgba(117,240,194,.48); transform: translateY(-4px); }
+    .card { transition: border-color .25s ease, transform .25s ease, box-shadow .25s ease; }
+    .eyebrow { font: 500 11px 'DM Mono', monospace; letter-spacing: .16em; text-transform: uppercase; color: #75f0c2; }
+    .tag { border: 1px solid #2a3b50; background: rgba(128,191,255,.06); }
+    .nav-link { color: #a9b7c9; transition: color .2s; }
+    .nav-link:hover { color: #75f0c2; }
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    ::selection { background: rgba(117,240,194,.25); color: #fff; }
+
+    /* ---------- Enhancements ---------- */
+    /* scroll progress */
+    #progress { position: fixed; top: 0; left: 0; height: 3px; width: 100%; z-index: 100; transform-origin: 0 50%; transform: scaleX(0);
+      background: linear-gradient(90deg, #75f0c2, #80bfff); box-shadow: 0 0 12px rgba(117,240,194,.6); }
+
+    /* animated gradient text */
+    .gradient-text { background-size: 220% 100%; animation: shimmer 6s ease-in-out infinite alternate; }
+    @keyframes shimmer { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
+
+    /* floating background blobs & hero badge */
+    @keyframes drift { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(40px,-30px) scale(1.12); } }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    .blob-a { animation: drift 14s ease-in-out infinite; }
+    .blob-b { animation: drift 18s ease-in-out infinite reverse; }
+    .float { animation: float 5s ease-in-out infinite; }
+
+    /* hero entrance */
+    @keyframes rise { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+    .hero-in > * { opacity: 0; animation: rise .8s cubic-bezier(.2,.7,.2,1) forwards; }
+    .hero-in > *:nth-child(1) { animation-delay: .05s; } .hero-in > *:nth-child(2) { animation-delay: .15s; }
+    .hero-in > *:nth-child(3) { animation-delay: .28s; } .hero-in > *:nth-child(4) { animation-delay: .4s; }
+    .hero-in > *:nth-child(5) { animation-delay: .52s; } .hero-in > *:nth-child(6) { animation-delay: .64s; }
+    .panel-in { opacity: 0; animation: rise 1s .35s cubic-bezier(.2,.7,.2,1) forwards; }
+
+    /* code panel: lines type in, cursor blinks */
+    .code-line { opacity: 0; transform: translateX(-8px); animation: lineIn .45s ease forwards; }
+    @keyframes lineIn { to { opacity: 1; transform: none; } }
+    .caret { display: inline-block; width: 7px; height: 1em; background: #75f0c2; vertical-align: -2px; margin-left: 3px; animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    #tilt { transition: transform .2s ease-out; transform-style: preserve-3d; will-change: transform; }
+
+    /* cards: smooth reveal + hover lift + cursor spotlight */
+    .card { position: relative; overflow: hidden; transition: opacity .7s ease, transform .35s ease, border-color .25s ease, box-shadow .3s ease; }
+    .card:hover { transform: none; }
+    .card.visible:hover { transform: translateY(-6px); box-shadow: 0 20px 50px -20px rgba(117,240,194,.25); }
+    .card::before { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .3s;
+      background: radial-gradient(380px circle at var(--mx,50%) var(--my,50%), rgba(117,240,194,.10), transparent 60%); }
+    .card:hover::before { opacity: 1; }
+    .card::after { content: ""; position: absolute; top: 0; left: -60%; width: 40%; height: 100%; pointer-events: none;
+      background: linear-gradient(100deg, transparent, rgba(255,255,255,.05), transparent); transform: skewX(-20deg); }
+    .card:hover::after { animation: sweep .9s ease; }
+    @keyframes sweep { to { left: 130%; } }
+
+    /* tags & small panels */
+    .tag { transition: transform .2s ease, border-color .2s ease, color .2s ease, background .2s ease; }
+    .tag:hover { transform: translateY(-2px); border-color: rgba(117,240,194,.5); color: #75f0c2; background: rgba(117,240,194,.08); }
+    .rounded-xl.border.border-line { transition: transform .25s ease, border-color .25s ease; }
+    .rounded-xl.border.border-line:hover { transform: translateY(-3px); border-color: rgba(117,240,194,.35); }
+
+    /* links: animated arrow + nav underline */
+    main a.inline-flex span { display: inline-block; transition: transform .25s ease; }
+    main a.inline-flex:hover span { transform: translate(3px,-3px); }
+    .nav-link { position: relative; }
+    .nav-link::after { content: ""; position: absolute; left: 0; bottom: -6px; height: 2px; width: 100%; background: #75f0c2; border-radius: 2px;
+      transform: scaleX(0); transform-origin: left; transition: transform .3s ease; }
+    .nav-link:hover::after, .nav-link.active::after { transform: scaleX(1); }
+    .nav-link.active { color: #75f0c2; }
+
+    /* buttons: shine */
+    .btn-shine { position: relative; overflow: hidden; }
+    .btn-shine::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 30%, rgba(255,255,255,.45) 50%, transparent 70%);
+      transform: translateX(-120%); }
+    .btn-shine:hover::after { transform: translateX(120%); transition: transform .7s ease; }
+
+    /* logo + header */
+    header { transition: background .3s, box-shadow .3s; }
+    header.scrolled { background: rgba(9,13,24,.92); box-shadow: 0 10px 30px -15px rgba(0,0,0,.6); }
+    header a:first-child span:first-child { transition: transform .4s ease, box-shadow .3s; }
+    header a:first-child:hover span:first-child { transform: rotate(-8deg) scale(1.08); box-shadow: 0 0 20px rgba(117,240,194,.35); }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .reveal, .hero-in > *, .panel-in, .code-line { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+</head>
+
+<body class="font-sans text-slate-200 antialiased">
+  <div id="progress"></div>
+  <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+    <div class="grid-bg absolute inset-0"></div>
+    <div class="blob-a absolute -top-48 left-1/2 h-[520px] w-[720px] -translate-x-1/2 rounded-full bg-emerald-400/10 blur-[130px]"></div>
+    <div class="blob-b absolute right-[-220px] top-[760px] h-[420px] w-[420px] rounded-full bg-sky-400/10 blur-[130px]"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 border-b border-white/[.07] bg-[#090d18]/80 backdrop-blur-xl">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Main navigation">
+      <a href="#home" class="flex items-center gap-3">
+        <span class="grid h-9 w-9 place-items-center rounded-xl border border-mint/30 bg-mint/10 font-mono text-sm font-bold text-mint">SK</span>
+        <span class="font-semibold tracking-tight text-white">Sreethul<span class="text-mint">.</span></span>
+      </a>
+      <div class="hidden items-center gap-5 text-sm md:flex lg:gap-7">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#work">Selected work</a>
+        <a class="nav-link" href="#engineering">Engineering</a>
+        <a class="nav-link" href="#opensource">Open source</a>
+        <a class="nav-link" href="#api-testing">API & testing</a>
+        <a class="nav-link" href="#toolbox">Toolbox</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sreethulkrishna@gmail.com&su=Let%27s%20connect%20%E2%80%93%20saw%20your%20portfolio&body=Hi%20Sreethul%2C%0A%0A" target="_blank" rel="noreferrer" class="rounded-lg border border-mint/40 px-4 py-2 text-xs font-semibold text-mint transition hover:bg-mint hover:text-ink">Let's talk <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="relative mx-auto grid min-h-[650px] max-w-6xl items-center gap-14 px-5 pb-24 pt-24 lg:grid-cols-[1.2fr_.8fr] lg:px-8 lg:pt-28">
+      <div class="hero-in relative z-10">
+        <div class="mb-7 inline-flex items-center gap-2 rounded-full border border-mint/20 bg-mint/[.07] px-3 py-2 text-xs text-mint">
+          <span class="relative flex h-2 w-2"><span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-mint opacity-50"></span><span class="relative inline-flex h-2 w-2 rounded-full bg-mint"></span></span>
+          Python, Django & HTMX Developer · Open-source contributor
+        </div>
+        <p class="eyebrow mb-5">Hello, I'm Sreethul Krishna</p>
+        <h1 class="max-w-3xl text-5xl font-extrabold leading-[1.08] tracking-[-.055em] text-white sm:text-6xl lg:text-[4.7rem]">
+          I build software that makes <span class="gradient-text">complex work</span> feel simple.
+        </h1>
+        <p class="mt-7 max-w-2xl text-base leading-8 text-slate-400 sm:text-lg">
+          Python and Django developer focused on dependable backend systems, HRMS & CRM platforms, and integrations that connect software with the real world.
+        </p>
+        <div class="mt-9 flex flex-wrap gap-3">
+          <a href="#work" class="btn-shine rounded-xl bg-mint px-5 py-3 text-sm font-bold text-ink transition hover:-translate-y-1 hover:shadow-glow">Explore my work <span aria-hidden="true">↘</span></a>
+          <a href="https://github.com/SreethulKrishna" target="_blank" rel="noreferrer" class="rounded-xl border border-line px-5 py-3 text-sm font-semibold text-white transition hover:border-slate-500 hover:bg-white/5">View GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="mt-12 flex flex-wrap gap-x-7 gap-y-3 text-xs text-slate-500">
+          <span><span class="mr-2 text-mint">⌘</span>Backend engineering</span>
+          <span><span class="mr-2 text-mint">⌘</span>Product development</span>
+          <span><span class="mr-2 text-mint">⌘</span>Open source</span>
+        </div>
+      </div>
+
+      <!-- Decorative code panel -->
+      <div class="panel-in relative mx-auto w-full max-w-md">
+       <div id="tilt">
+        <div class="absolute -inset-5 rounded-[2rem] bg-gradient-to-br from-mint/10 to-sky-400/10 blur-2xl"></div>
+        <div id="codepanel" class="glass relative overflow-hidden rounded-2xl border border-line shadow-2xl shadow-black/30">
+          <div class="flex items-center justify-between border-b border-line px-5 py-4">
+            <div class="flex gap-2"><span class="h-2.5 w-2.5 rounded-full bg-rose-400/80"></span><span class="h-2.5 w-2.5 rounded-full bg-amber-300/80"></span><span class="h-2.5 w-2.5 rounded-full bg-mint/80"></span></div>
+            <span class="font-mono text-[10px] text-slate-500">developer.py</span>
+            <span class="text-xs text-slate-600">•••</span>
+          </div>
+          <div class="p-6 font-mono text-[12px] leading-[2.2] sm:text-[13px]">
+            <p class="text-slate-600">01&nbsp; <span class="text-purple-300">class</span> <span class="text-sky-300">Developer</span>:</p>
+            <p class="text-slate-600">02&nbsp;&nbsp;&nbsp; <span class="text-purple-300">def</span> <span class="text-amber-200">__init__</span>(self):</p>
+            <p class="text-slate-600">03&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; self.name = <span class="text-mint">"Sreethul Krishna"</span></p>
+            <p class="text-slate-600">04&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; self.role = <span class="text-mint">"Python / Django"</span></p>
+            <p class="text-slate-600">05&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; self.focus = [</p>
+            <p class="pl-14 text-mint">"Scalable systems",</p>
+            <p class="pl-14 text-mint">"HRMS & CRM",</p>
+            <p class="pl-14 text-mint">"Device integrations"</p>
+            <p class="text-slate-600">06&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ]</p>
+            <p class="mt-4 text-slate-600">07&nbsp; <span class="text-purple-300">return</span> <span class="text-sky-300">impact</span>(code, people)</p>
+            <div class="mt-6 flex items-center gap-2 border-t border-line pt-5 text-[10px] text-slate-500"><span class="h-2 w-2 rounded-full bg-mint"></span> Turning ideas into useful software</div>
+          </div>
+        </div>
+        <div class="float absolute -bottom-7 -left-7 hidden rounded-xl border border-line bg-panel px-4 py-3 shadow-xl sm:block">
+          <p class="font-mono text-[10px] text-slate-500">CURRENTLY BUILDING</p>
+          <p class="mt-1 text-sm font-semibold text-white">HRMS · CRM · Python tools</p>
+        </div>
+       </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="border-y border-white/[.06] bg-white/[.015]">
+      <div class="mx-auto grid max-w-6xl gap-12 px-5 py-24 lg:grid-cols-[.7fr_1.3fr] lg:px-8">
+        <div class="reveal">
+          <p class="eyebrow">01 / About</p>
+          <h2 class="mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">Engineering with a <span class="text-mint">practical mindset.</span></h2>
+        </div>
+        <div class="reveal">
+          <p class="text-lg leading-8 text-slate-300">I'm a Python/Django developer working on business software where reliability, maintainability, and thoughtful workflows matter. My work spans application development, third-party integrations, and reusable open-source libraries.</p>
+          <p class="mt-5 leading-8 text-slate-400">I enjoy understanding how a business process works end to end, then shaping the backend, interfaces, and integrations that make it easier to operate. I am particularly interested in clean Django architecture, automation, and systems that scale with real usage.</p>
+          <div class="mt-6 flex flex-wrap gap-2"><span class="tag rounded-full px-3.5 py-1.5 text-xs text-slate-300">📍 Kozhikode, Kerala, India</span><span class="tag rounded-full px-3.5 py-1.5 text-xs text-slate-300">💼 Python Developer · Cybrosys Technologies</span><span class="tag rounded-full px-3.5 py-1.5 text-xs text-slate-300">🗣 English · Hindi · Malayalam</span></div>
+          <p class="mt-6 leading-8 text-slate-400">Skilled in backend and frontend development, integrations, and performance optimization, with hands-on experience in automated workflows, biometric attendance systems, and dynamic dashboards for large-scale user environments.</p>
+          <div class="mt-8 grid gap-4 sm:grid-cols-2">
+            <div class="rounded-xl border border-line bg-panel/70 p-5"><p class="text-sm font-semibold text-white">Product-minded development</p><p class="mt-2 text-sm leading-6 text-slate-500">Building features around real operational needs, not just isolated endpoints.</p></div>
+            <div class="rounded-xl border border-line bg-panel/70 p-5"><p class="text-sm font-semibold text-white">Integration engineering</p><p class="mt-2 text-sm leading-6 text-slate-500">Connecting devices, APIs, identity systems, and business applications.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Experience -->
+    <section id="experience" class="mx-auto max-w-6xl px-5 py-24 lg:px-8">
+      <div class="reveal mb-12">
+        <p class="eyebrow">02 / Experience</p>
+        <h2 class="mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">Where I've been building.</h2>
+      </div>
+      <article class="card reveal rounded-2xl p-6 sm:p-8">
+        <div class="flex flex-wrap items-start justify-between gap-4">
+          <div><span class="eyebrow">Nov 2022 — Present</span><h3 class="mt-3 text-2xl font-bold text-white">Python Developer</h3><p class="mt-1 text-slate-400">Cybrosys Technologies</p></div>
+          <span class="rounded-lg border border-mint/20 bg-mint/10 px-3 py-1.5 font-mono text-[10px] text-mint">Current role</span>
+        </div>
+        <ul class="mt-6 grid gap-x-10 gap-y-4 text-sm leading-7 text-slate-400 md:grid-cols-2">
+          <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-mint"></span>Developed and maintained web applications using Python/Django.</li>
+          <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-mint"></span>Built Horilla HRMS and CRM solutions.</li>
+          <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-mint"></span>Integrated LDAP multi-mapping functionality for enterprise authentication.</li>
+          <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-mint"></span>Developed permission-based dynamic menus with lazy-loading using HTMX.</li>
+          <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-mint"></span>Integrated biometric devices for attendance tracking: ZKTeco, Matrix, Anviz, Dahua, eTimeOffice and Hikvision.</li>
+          <li class="flex gap-3"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-mint"></span>Implemented webhooks for real-time event triggers such as check-in/out and leave status.</li>
+          <li class="flex gap-3 md:col-span-2"><span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-mint"></span>Migrated static dashboards into fully dynamic Django templates with user-based rendering.</li>
+        </ul>
+        <div class="mt-6 flex flex-wrap gap-2"><span class="tag rounded-md px-2.5 py-1 text-xs">ZKTeco</span><span class="tag rounded-md px-2.5 py-1 text-xs">Matrix</span><span class="tag rounded-md px-2.5 py-1 text-xs">Anviz</span><span class="tag rounded-md px-2.5 py-1 text-xs">Dahua</span><span class="tag rounded-md px-2.5 py-1 text-xs">eTimeOffice</span><span class="tag rounded-md px-2.5 py-1 text-xs">Hikvision</span><span class="tag rounded-md px-2.5 py-1 text-xs">LDAP</span><span class="tag rounded-md px-2.5 py-1 text-xs">Webhooks</span><span class="tag rounded-md px-2.5 py-1 text-xs">HTMX</span></div>
+      </article>
+    </section>
+
+    <!-- Selected work -->
+    <section id="work" class="mx-auto max-w-6xl px-5 py-24 lg:px-8">
+      <div class="reveal mb-12 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+        <div><p class="eyebrow">03 / Selected work</p><h2 class="mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">Building beyond the code.</h2></div>
+        <p class="max-w-md text-sm leading-7 text-slate-400">A selection of platforms and engineering areas I've contributed to. Explore the repositories to see the implementation.</p>
+      </div>
+      <div class="grid gap-5 md:grid-cols-2">
+        <article class="card reveal rounded-2xl p-6 sm:p-7 md:col-span-2">
+          <div class="flex flex-wrap items-start justify-between gap-4">
+            <div><span class="eyebrow">Enterprise platform · Open source</span><h3 class="mt-3 text-2xl font-bold text-white">Horilla HRMS</h3></div>
+            <span class="rounded-lg border border-mint/20 bg-mint/10 px-3 py-1.5 font-mono text-[10px] text-mint">HR technology</span>
+          </div>
+          <p class="mt-4 max-w-3xl leading-7 text-slate-400">An open-source human resource management platform for employee operations and connected HR workflows. My contributions span Django backend development, feature delivery, integrations, migrations, localization, permission-aware workflows, and release maintenance across the Horilla ecosystem.</p>
+          <div class="mt-5 flex flex-wrap gap-2"><span class="tag rounded-md px-2.5 py-1 text-xs text-slate-300">Python</span><span class="tag rounded-md px-2.5 py-1 text-xs text-slate-300">Django</span><span class="tag rounded-md px-2.5 py-1 text-xs text-slate-300">PostgreSQL</span><span class="tag rounded-md px-2.5 py-1 text-xs text-slate-300">HTMX</span></div>
+          <a class="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-mint hover:text-white" href="https://github.com/horilla/horilla-hr" target="_blank" rel="noreferrer">Explore Horilla HRMS <span>↗</span></a>
+        </article>
+
+        <article class="card reveal rounded-2xl p-6 sm:p-7">
+          <p class="eyebrow">Customer relationship management</p>
+          <h3 class="mt-3 text-xl font-bold text-white">Horilla CRM</h3>
+          <p class="mt-4 text-sm leading-7 text-slate-400">An open-source Django CRM for leads, contacts, accounts, opportunities, activities, and sales workflows. My work includes feature development, database and migration changes, UI behavior, API integrations, bug fixing, and release-level maintenance.</p>
+          <div class="mt-5 flex flex-wrap gap-2"><span class="tag rounded-md px-2.5 py-1 text-xs">Django</span><span class="tag rounded-md px-2.5 py-1 text-xs">HTMX</span><span class="tag rounded-md px-2.5 py-1 text-xs">Tailwind CSS</span></div>
+          <a class="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-mint hover:text-white" href="https://github.com/horilla/horilla-crm" target="_blank" rel="noreferrer">Explore CRM <span>↗</span></a>
+        </article>
+
+        <article class="card reveal rounded-2xl p-6 sm:p-7">
+          <p class="eyebrow">Device & attendance integration</p>
+          <h3 class="mt-3 text-xl font-bold text-white">Biometric ecosystem</h3>
+          <p class="mt-4 text-sm leading-7 text-slate-400">Python integrations and reusable libraries that help applications communicate with biometric and access-control systems, bringing device data into business workflows. Integrated devices include ZKTeco, Matrix, Anviz, Dahua, eTimeOffice and Hikvision.</p>
+          <div class="mt-5 flex flex-wrap gap-2"><span class="tag rounded-md px-2.5 py-1 text-xs">Python SDKs</span><span class="tag rounded-md px-2.5 py-1 text-xs">REST APIs</span><span class="tag rounded-md px-2.5 py-1 text-xs">Attendance</span></div>
+          <a class="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-mint hover:text-white" href="#opensource">See integration libraries <span>↘</span></a>
+        </article>
+
+        <article class="card reveal rounded-2xl p-6 sm:p-7 md:col-span-2">
+          <div class="flex flex-wrap items-start justify-between gap-4">
+            <div><p class="eyebrow">Community project · Donated to a school</p><h3 class="mt-3 text-xl font-bold text-white">School Management Mobile App</h3></div>
+            <span class="rounded-lg border border-mint/20 bg-mint/10 px-3 py-1.5 font-mono text-[10px] text-mint">Free to use</span>
+          </div>
+          <p class="mt-4 max-w-4xl text-sm leading-7 text-slate-400">Designed and donated a lightweight Android application to help a school manage everyday records without subscription fees or dedicated server infrastructure. The app is built with Flutter and Dart, uses Google Apps Script as its API layer, and stores data in Google Sheets—keeping hosting and database-server costs out of the setup.</p>
+          <div class="mt-5 grid gap-4 sm:grid-cols-2">
+            <div class="rounded-xl border border-line bg-black/10 p-4">
+              <h4 class="text-sm font-semibold text-white">Completed: Bus Fee Management</h4>
+              <p class="mt-2 text-sm leading-6 text-slate-500">Add student fee entries, validate form data, select the current month automatically, and show submission progress and confirmation.</p>
+            </div>
+            <div class="rounded-xl border border-line bg-black/10 p-4">
+              <h4 class="text-sm font-semibold text-white">Planned: School records</h4>
+              <p class="mt-2 text-sm leading-6 text-slate-500">Teacher, class, and student records with dynamically loaded dropdowns. Editing, deletion, search, duplicate checks, and richer fee reports are planned enhancements.</p>
+            </div>
+          </div>
+          <div class="mt-5 flex flex-wrap gap-2"><span class="tag rounded-md px-2.5 py-1 text-xs">Flutter</span><span class="tag rounded-md px-2.5 py-1 text-xs">Dart</span><span class="tag rounded-md px-2.5 py-1 text-xs">Google Apps Script</span><span class="tag rounded-md px-2.5 py-1 text-xs">Google Sheets</span><span class="tag rounded-md px-2.5 py-1 text-xs">Android APK</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Engineering contributions -->
+    <section id="engineering" class="border-y border-white/[.06] bg-white/[.015]">
+      <div class="mx-auto max-w-6xl px-5 py-24 lg:px-8">
+        <div class="reveal mb-12">
+          <p class="eyebrow">04 / Engineering contributions</p>
+          <h2 class="mt-4 max-w-3xl text-3xl font-bold tracking-tight text-white sm:text-4xl">Working across the full Django product lifecycle.</h2>
+          <p class="mt-4 max-w-3xl leading-7 text-slate-400">Beyond individual features, I work on the engineering foundations that keep a business application extensible, maintainable, secure, and reliable as it evolves.</p>
+        </div>
+        <div class="grid gap-5 md:grid-cols-2">
+          <article class="card reveal rounded-2xl p-6 sm:p-7">
+            <p class="eyebrow">Architecture & modularity</p>
+            <h3 class="mt-3 text-xl font-bold text-white">Modular Django application design</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-400">Work across modular HRMS and CRM apps, reusable views and templates, app registration, extension points, and integration boundaries. Focus on keeping features independently maintainable while fitting into a cohesive product.</p>
+            <div class="mt-5 flex flex-wrap gap-2"><span class="tag rounded-md px-2.5 py-1 text-xs">Django apps</span><span class="tag rounded-md px-2.5 py-1 text-xs">Plugin architecture</span><span class="tag rounded-md px-2.5 py-1 text-xs">Reusable components</span></div>
+          </article>
+          <article class="card reveal rounded-2xl p-6 sm:p-7">
+            <p class="eyebrow">Database & migrations</p>
+            <h3 class="mt-3 text-xl font-bold text-white">Schema evolution & data migrations</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-400">Handle Django migration dependencies, upgrade paths, data preservation, and app-boundary changes. One example is moving scheduled-export functionality from Core into Mail while preserving existing schedules and stable integration points.</p>
+            <div class="mt-5 flex flex-wrap gap-2"><span class="tag rounded-md px-2.5 py-1 text-xs">Django migrations</span><span class="tag rounded-md px-2.5 py-1 text-xs">PostgreSQL</span><span class="tag rounded-md px-2.5 py-1 text-xs">SQLite</span></div>
+          </article>
+          <article class="card reveal rounded-2xl p-6 sm:p-7">
+            <p class="eyebrow">Internationalization</p>
+            <h3 class="mt-3 text-xl font-bold text-white">Localization, RTL & calendar-aware data</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-400">Improve localized experiences, including Persian translations, right-to-left interface behavior, and calendar-aware date grouping. Ensure date-based reports and chart periods follow the user's calendar rather than assuming Gregorian boundaries.</p>
+            <div class="mt-5 flex flex-wrap gap-2"><span class="tag rounded-md px-2.5 py-1 text-xs">i18n / l10n</span><span class="tag rounded-md px-2.5 py-1 text-xs">RTL</span><span class="tag rounded-md px-2.5 py-1 text-xs">Jalali calendar</span></div>
+          </article>
+          <article class="card reveal rounded-2xl p-6 sm:p-7">
+            <p class="eyebrow">Testing & release engineering</p>
+            <h3 class="mt-3 text-xl font-bold text-white">Regression testing & upgrade validation</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-400">Validate feature behavior, migration compatibility, permissions, and integration paths. Use focused Django test suites and manual browser verification across roles, themes, languages, and request types.</p>
+            <div class="mt-5 flex flex-wrap gap-2"><span class="tag rounded-md px-2.5 py-1 text-xs">Django TestCase</span><span class="tag rounded-md px-2.5 py-1 text-xs">Upgrade testing</span><span class="tag rounded-md px-2.5 py-1 text-xs">Regression testing</span></div>
+          </article>
+        </div>
+        <div class="reveal mt-5 rounded-2xl border border-line bg-panel/60 p-6 sm:p-7">
+          <p class="eyebrow">Other product engineering areas</p>
+          <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div><h3 class="font-semibold text-white">Workflow automation</h3><p class="mt-2 text-sm leading-6 text-slate-500">Scheduled jobs, exports, notifications, and background processing.</p></div>
+            <div><h3 class="font-semibold text-white">API development</h3><p class="mt-2 text-sm leading-6 text-slate-500">REST endpoints, serializers, authentication, and permission scopes.</p></div>
+            <div><h3 class="font-semibold text-white">Responsive experiences</h3><p class="mt-2 text-sm leading-6 text-slate-500">HTMX-driven interactions, mobile workflows, and UI consistency.</p></div>
+            <div><h3 class="font-semibold text-white">Maintainability</h3><p class="mt-2 text-sm leading-6 text-slate-500">Refactoring, documentation, code review, and release notes.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open source -->
+    <section id="opensource" class="border-y border-white/[.06] bg-white/[.015]">
+      <div class="mx-auto max-w-6xl px-5 py-24 lg:px-8">
+        <div class="reveal mb-12">
+          <p class="eyebrow">05 / Open source</p>
+          <h2 class="mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">Small libraries. Useful connections.</h2>
+          <p class="mt-4 max-w-2xl leading-7 text-slate-400">I build and maintain Python tools that make integrations easier to work with. These projects reflect my interest in developer experience and real-world device APIs.</p>
+        </div>
+        <div class="grid gap-4 md:grid-cols-3">
+          <article class="card reveal rounded-2xl p-6">
+            <div class="flex items-center justify-between"><span class="font-mono text-xs text-mint">01 / PYTHON PACKAGE</span><span class="text-xl text-slate-500">⌁</span></div>
+            <h3 class="mt-5 text-lg font-bold text-white">pycosec</h3>
+            <p class="mt-3 min-h-[84px] text-sm leading-7 text-slate-400">A Python library for interacting with Matrix COSEC biometric devices, including user, device, attendance, and credential operations.</p>
+            <a class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-mint hover:text-white" href="https://github.com/SreethulKrishna/pycosec" target="_blank" rel="noreferrer">View repository ↗</a>
+          </article>
+          <article class="card reveal rounded-2xl p-6">
+            <div class="flex items-center justify-between"><span class="font-mono text-xs text-mint">02 / PYTHON PACKAGE</span><span class="text-xl text-slate-500">⌁</span></div>
+            <h3 class="mt-5 text-lg font-bold text-white">crosschexcloudapi</h3>
+            <p class="mt-3 min-h-[84px] text-sm leading-7 text-slate-400">A Python library for integrating with the Anviz CrossChex Cloud API for attendance and device-management workflows.</p>
+            <a class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-mint hover:text-white" href="https://github.com/SreethulKrishna/crosschexcloudapi" target="_blank" rel="noreferrer">View repository ↗</a>
+          </article>
+          <article class="card reveal rounded-2xl p-6">
+            <div class="flex items-center justify-between"><span class="font-mono text-xs text-mint">03 / PYTHON PACKAGE</span><span class="text-xl text-slate-500">⌁</span></div>
+            <h3 class="mt-5 text-lg font-bold text-white">pydahua</h3>
+            <p class="mt-3 min-h-[84px] text-sm leading-7 text-slate-400">A Python SDK for working with Dahua biometric and access-control devices.</p>
+            <a class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-mint hover:text-white" href="https://github.com/SreethulKrishna/pydahua" target="_blank" rel="noreferrer">View repository ↗</a>
+          </article>
+          <article class="card reveal rounded-2xl p-6 md:col-span-3">
+            <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+              <div><p class="eyebrow">Also building</p><h3 class="mt-2 text-lg font-bold text-white">pyetimeoffice</h3><p class="mt-2 text-sm text-slate-400">A Python client for ETimeOffice attendance APIs, built to retrieve punch records and connect attendance data with business applications.</p></div>
+              <div class="flex flex-wrap gap-4"><a class="inline-flex items-center gap-2 text-sm font-semibold text-mint hover:text-white" href="https://github.com/SreethulKrishna/pyetimeoffice" target="_blank" rel="noreferrer">GitHub ↗</a><a class="inline-flex items-center gap-2 text-sm font-semibold text-slate-300 hover:text-mint" href="https://pypi.org/project/pyetimeoffice/" target="_blank" rel="noreferrer">PyPI ↗</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="reveal mt-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-line bg-panel/60 p-6">
+          <div><p class="font-semibold text-white">More experiments, contributions, and code</p><p class="mt-1 text-sm text-slate-500">Browse my public repositories on GitHub.</p></div>
+          <a href="https://github.com/SreethulKrishna?tab=repositories" target="_blank" rel="noreferrer" class="rounded-lg border border-line px-4 py-2.5 text-sm font-semibold text-white hover:border-mint/50 hover:text-mint">All repositories ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- API automation & application security -->
+    <section id="api-testing" class="border-y border-white/[.06] bg-white/[.015]">
+      <div class="mx-auto max-w-6xl px-5 py-24 lg:px-8">
+        <div class="reveal mb-12"><p class="eyebrow">06 / API automation & application security</p><h2 class="mt-4 max-w-3xl text-3xl font-bold tracking-tight text-white sm:text-4xl">Automating API coverage. Inspecting application behavior.</h2><p class="mt-4 max-w-3xl leading-7 text-slate-400">I combine Python automation, Postman, and Burp Suite to test real application endpoints, validate authentication flows, and investigate access-control behavior.</p></div>
+        <div class="grid gap-5 lg:grid-cols-2">
+          <article class="card reveal rounded-2xl p-6 sm:p-7"><p class="eyebrow">Python tooling · Django · Postman</p><h3 class="mt-3 text-xl font-bold text-white">Django URL-to-Postman collection generator</h3><p class="mt-3 text-sm leading-7 text-slate-400">A Python script that discovers URL patterns from a Django project and generates a Postman Collection JSON file. I populate endpoint-specific values and configure request parameters, headers, bodies, cookies, and authentication, then run the collection to find broken routes and unexpected responses. Pre-request and post-response scripts automate validation and result tracking, and I run both authenticated and unauthenticated API tests for large-scale API validation.</p>
+            <div class="mt-5 rounded-xl border border-line bg-[#090f1b] p-4 font-mono text-xs leading-7"><p class="text-slate-600"># Workflow</p><p><span class="text-mint">01</span> Discover Django URL patterns</p><p><span class="text-mint">02</span> Export Postman Collection JSON</p><p><span class="text-mint">03</span> Populate endpoint request data</p><p><span class="text-mint">04</span> Execute collection & inspect failures</p></div>
+            <div class="mt-5 flex flex-wrap gap-2"><span class="tag rounded-md px-2.5 py-1 text-xs">Python</span><span class="tag rounded-md px-2.5 py-1 text-xs">Django URL resolver</span><span class="tag rounded-md px-2.5 py-1 text-xs">Postman Collection</span><span class="tag rounded-md px-2.5 py-1 text-xs">Regression checks</span></div></article>
+          <article class="card reveal rounded-2xl p-6 sm:p-7"><p class="eyebrow">Burp Suite · Web application testing</p><h3 class="mt-3 text-xl font-bold text-white">HTTP inspection & authorization testing</h3><p class="mt-3 text-sm leading-7 text-slate-400">Use Burp Suite to intercept and inspect HTTP traffic, replay requests, vary selected parameters, and compare application responses across authenticated and unauthenticated sessions.</p>
+            <div class="mt-5 grid gap-3 sm:grid-cols-2"><div class="rounded-xl border border-line bg-[#090f1b] p-4"><p class="font-mono text-xs text-mint">PROXY</p><p class="mt-2 text-sm font-semibold text-white">Intercept requests</p><p class="mt-1 text-xs leading-5 text-slate-500">Inspect headers, cookies, parameters, and responses.</p></div><div class="rounded-xl border border-line bg-[#090f1b] p-4"><p class="font-mono text-xs text-mint">REPEATER</p><p class="mt-2 text-sm font-semibold text-white">Replay & compare</p><p class="mt-1 text-xs leading-5 text-slate-500">Modify requests and observe response differences.</p></div><div class="rounded-xl border border-line bg-[#090f1b] p-4"><p class="font-mono text-xs text-mint">INTRUDER</p><p class="mt-2 text-sm font-semibold text-white">Parameter variation</p><p class="mt-1 text-xs leading-5 text-slate-500">Payload-based testing and request fuzzing on selected parameters.</p></div><div class="rounded-xl border border-line bg-[#090f1b] p-4"><p class="font-mono text-xs text-mint">ACCESS CONTROL</p><p class="mt-2 text-sm font-semibold text-white">Permission boundaries</p><p class="mt-1 text-xs leading-5 text-slate-500">Check protected views and role-based access behavior.</p></div></div>
+            <div class="mt-5 flex flex-wrap gap-2"><span class="tag rounded-md px-2.5 py-1 text-xs">Proxy</span><span class="tag rounded-md px-2.5 py-1 text-xs">Repeater</span><span class="tag rounded-md px-2.5 py-1 text-xs">Intruder</span><span class="tag rounded-md px-2.5 py-1 text-xs">Authentication testing</span><span class="tag rounded-md px-2.5 py-1 text-xs">HTMX requests</span></div></article>
+        </div>
+        <div class="reveal mt-5 rounded-2xl border border-line bg-panel/60 p-6 sm:p-7"><p class="eyebrow">What I validate</p><div class="mt-4 grid gap-5 sm:grid-cols-3"><div><h3 class="font-semibold text-white">Request correctness</h3><p class="mt-2 text-sm leading-6 text-slate-500">Methods, parameters, payloads, headers, cookies, and response codes.</p></div><div><h3 class="font-semibold text-white">Authentication & permissions</h3><p class="mt-2 text-sm leading-6 text-slate-500">Session behavior, CSRF handling, authenticated access, and unauthorized requests.</p></div><div><h3 class="font-semibold text-white">HTMX & regression behavior</h3><p class="mt-2 text-sm leading-6 text-slate-500">HTMX-specific requests and repeatable checks after application changes.</p></div><div class="sm:col-span-3"><h3 class="font-semibold text-white">Security findings</h3><p class="mt-2 text-sm leading-6 text-slate-500">Identifying security issues through parameter manipulation and response analysis.</p></div></div></div>
+      </div>
+    </section>
+
+    <!-- Toolbox -->
+    <section id="toolbox" class="mx-auto max-w-6xl px-5 py-24 lg:px-8">
+      <div class="reveal mb-12"><p class="eyebrow">07 / Toolbox</p><h2 class="mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">Tools I use to make things work.</h2></div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="card reveal rounded-xl p-5"><p class="font-mono text-xs text-mint">BACKEND</p><h3 class="mt-4 font-semibold text-white">Application engineering</h3><p class="mt-3 text-sm leading-7 text-slate-400">Python · Django · Django REST Framework · Celery</p></div>
+        <div class="card reveal rounded-xl p-5"><p class="font-mono text-xs text-mint">FRONTEND</p><h3 class="mt-4 font-semibold text-white">Web interfaces</h3><p class="mt-3 text-sm leading-7 text-slate-400">HTMX · JavaScript · Tailwind CSS · HTML</p></div>
+        <div class="card reveal rounded-xl p-5"><p class="font-mono text-xs text-mint">DATA</p><h3 class="mt-4 font-semibold text-white">Data & persistence</h3><p class="mt-3 text-sm leading-7 text-slate-400">PostgreSQL · MySQL · Redis</p></div>
+        <div class="card reveal rounded-xl p-5"><p class="font-mono text-xs text-mint">INTEGRATION & OPS</p><h3 class="mt-4 font-semibold text-white">Connecting systems</h3><p class="mt-3 text-sm leading-7 text-slate-400">REST APIs · SMTP · Postman · Burp Suite · LDAP · Webhooks · Docker · Nginx · WSL · Windows Server</p></div>
+      </div>
+      <div class="reveal mt-8 rounded-2xl border border-line bg-panel/60 p-6 sm:p-8">
+        <p class="eyebrow">Areas of interest</p>
+        <div class="mt-5 flex flex-wrap gap-2.5">
+          <span class="tag rounded-full px-4 py-2 text-sm">Scalable Django architecture</span><span class="tag rounded-full px-4 py-2 text-sm">Workflow automation</span><span class="tag rounded-full px-4 py-2 text-sm">Biometric integrations</span><span class="tag rounded-full px-4 py-2 text-sm">Event-driven systems</span><span class="tag rounded-full px-4 py-2 text-sm">Performance optimization</span><span class="tag rounded-full px-4 py-2 text-sm">Developer tooling</span><span class="tag rounded-full px-4 py-2 text-sm">Dynamic templates</span><span class="tag rounded-full px-4 py-2 text-sm">Permissions systems</span><span class="tag rounded-full px-4 py-2 text-sm">Webhooks</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Education -->
+    <section id="education" class="mx-auto max-w-6xl px-5 py-24 lg:px-8">
+      <div class="reveal mb-12"><p class="eyebrow">08 / Education & background</p><h2 class="mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">Where it started.</h2></div>
+      <div class="grid gap-5 md:grid-cols-2">
+        <article class="card reveal rounded-2xl p-6 sm:p-7 md:col-span-2">
+          <div class="flex flex-wrap items-start justify-between gap-4"><div><p class="eyebrow">Academic project · 2 weeks · Team of 4</p><h3 class="mt-3 text-xl font-bold text-white">Profile Changer</h3></div><span class="rounded-lg border border-mint/20 bg-mint/10 px-3 py-1.5 font-mono text-[10px] text-mint">Android</span></div>
+          <p class="mt-4 max-w-3xl text-sm leading-7 text-slate-400">An Android app that manages calls and SMS based on location, with auto silent mode, auto SMS, and location-based call filtering.</p>
+          <div class="mt-5 flex flex-wrap gap-2"><span class="tag rounded-md px-2.5 py-1 text-xs">Android Studio</span><span class="tag rounded-md px-2.5 py-1 text-xs">NetBeans</span></div>
+        </article>
+        <article class="card reveal rounded-2xl p-6"><p class="eyebrow">2017 — 2020</p><h3 class="mt-3 text-lg font-bold text-white">BSc. Computer Science</h3><p class="mt-2 text-sm leading-7 text-slate-400">Calicut University<br>College of Applied Science IHRD, Vazhakkad, Malappuram, Kerala</p></article>
+        <article class="card reveal rounded-2xl p-6"><p class="eyebrow">Languages</p><h3 class="mt-3 text-lg font-bold text-white">English · Hindi · Malayalam</h3><p class="mt-2 text-sm leading-7 text-slate-400">Based in Kozhikode, Kerala, India.</p></article>
+        <article class="card reveal rounded-2xl p-6"><p class="eyebrow">2015 — 2017 · 80%</p><h3 class="mt-3 text-lg font-bold text-white">Higher Secondary</h3><p class="mt-2 text-sm leading-7 text-slate-400">Govt. Higher Secondary School, Kunnamangalam, Kozhikode, Kerala</p></article>
+        <article class="card reveal rounded-2xl p-6"><p class="eyebrow">2014 — 2015 · 85%</p><h3 class="mt-3 text-lg font-bold text-white">High School</h3><p class="mt-2 text-sm leading-7 text-slate-400">Govt. Higher Secondary School, Kuttikkattoor, Kozhikode, Kerala</p></article>
+      </div>
+    </section>
+
+    <!-- Connect -->
+    <section id="contact" class="border-t border-white/[.06] bg-white/[.015]">
+      <div class="mx-auto max-w-6xl px-5 py-24 text-center lg:px-8">
+        <div class="reveal mx-auto max-w-3xl">
+          <p class="eyebrow">09 / Get in touch</p>
+          <h2 class="mt-5 text-4xl font-extrabold tracking-tight text-white sm:text-5xl">Have a problem worth <span class="gradient-text">solving?</span></h2>
+          <p class="mx-auto mt-6 max-w-xl leading-8 text-slate-400">I'm always interested in thoughtful engineering, open-source collaboration, and building software that makes a meaningful difference.</p>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sreethulkrishna@gmail.com&su=Let%27s%20connect%20%E2%80%93%20saw%20your%20portfolio&body=Hi%20Sreethul%2C%0A%0A" target="_blank" rel="noreferrer" class="btn-shine mt-9 inline-flex items-center gap-3 rounded-xl bg-mint px-6 py-3.5 text-sm font-bold text-ink transition hover:-translate-y-1 hover:shadow-glow">Send me an email <span>↗</span></a>
+          <p class="mt-8 text-sm text-slate-500">📍 Kozhikode, Kerala, India · 📞 <a class="nav-link" href="tel:+919539574690">+91 95395 74690</a></p>
+          <div class="mt-8 flex flex-wrap justify-center gap-x-7 gap-y-4 text-sm">
+            <a class="nav-link" href="https://github.com/SreethulKrishna" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a class="nav-link" href="https://www.linkedin.com/in/sreethul-krishna-6a470b227/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a class="nav-link" href="https://dev.to/sreethulkrishna" target="_blank" rel="noreferrer">DEV Community ↗</a>
+            <a class="nav-link" href="https://stackoverflow.com/users/21952259/sreethul" target="_blank" rel="noreferrer">Stack Overflow ↗</a>
+            <a class="nav-link" href="https://pypi.org/user/Sreethul24/" target="_blank" rel="noreferrer">PyPI ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/[.06]">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-5 py-7 text-xs text-slate-600 sm:flex-row lg:px-8">
+      <p>© <span id="year"></span> Sreethul Krishna. Built with purpose.</p>
+      <a href="#home" class="font-mono text-slate-500 hover:text-mint">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    // stagger siblings inside grids
+    document.querySelectorAll('.grid').forEach(g => {
+      [...g.children].filter(c => c.classList.contains('reveal')).forEach((c, i) => c.style.transitionDelay = (i * 90) + 'ms');
+    });
+    document.querySelectorAll('.reveal').forEach(el => {
+      observer.observe(el);
+      el.addEventListener('transitionend', () => { el.style.transitionDelay = '0ms'; }, { once: true });
+    });
+
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // scroll progress + sticky header + active nav link
+    const bar = document.getElementById('progress'), header = document.querySelector('header');
+    const links = [...document.querySelectorAll('.nav-link[href^="#"]')];
+    const sections = links.map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+    function onScroll() {
+      const h = document.documentElement;
+      bar.style.transform = 'scaleX(' + (h.scrollTop / (h.scrollHeight - h.clientHeight || 1)) + ')';
+      header.classList.toggle('scrolled', h.scrollTop > 20);
+      let current = null;
+      sections.forEach(s => { if (s.getBoundingClientRect().top < innerHeight * 0.4) current = s.id; });
+      links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + current));
+    }
+    addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+    // card cursor spotlight
+    document.querySelectorAll('.card').forEach(c => c.addEventListener('mousemove', e => {
+      const r = c.getBoundingClientRect();
+      c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    }));
+
+    // code panel: lines appear one by one, then a blinking caret
+    const lines = document.querySelectorAll('#codepanel .p-6 > p');
+    lines.forEach((p, i) => { p.classList.add('code-line'); p.style.animationDelay = (0.9 + i * 0.22) + 's'; });
+    const last = lines[lines.length - 1];
+    if (last) last.insertAdjacentHTML('beforeend', '<span class="caret"></span>');
+
+    // 3D tilt on the hero panel
+    const tilt = document.getElementById('tilt');
+    if (tilt && !reduce && matchMedia('(hover: hover)').matches) {
+      const wrap = tilt.parentElement;
+      wrap.addEventListener('mousemove', e => {
+        const r = wrap.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+        tilt.style.transform = 'perspective(900px) rotateY(' + (x * 10) + 'deg) rotateX(' + (-y * 10) + 'deg)';
+      });
+      wrap.addEventListener('mouseleave', () => tilt.style.transform = '');
+    }
+  </script>
+</body>
+</html>
