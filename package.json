@@ -1,0 +1,9 @@
+{
+  "name": "sreethulkrishna-github-io",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -c tailwind.config.js -i src/input.css -o assets/style.css --minify",
+    "watch": "tailwindcss -c tailwind.config.js -i src/input.css -o assets/style.css --watch"
+  },
+  "devDependencies": { "tailwindcss": "^3.4.17" }
+}
