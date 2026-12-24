@@ -37,7 +37,7 @@ Run `npm run build` after adding Tailwind classes to `index.html` or changing `s
 Pushing to `main` publishes the site through GitHub Pages (Settings → Pages → Deploy from a branch → `main` / root).
 
 ## Connect
-[GitHub](https://github.com/SreethulKrishna) · [LinkedIn](https://www.linkedin.com/in/sreethul-krishna-6a470b227/) · [DEV Community](https://dev.to/sreethulkrishna) · [Stack Overflow](https://stackoverflow.com/users/21952259/sreethul) · [PyPI](https://pypi.org/user/Sreethul24/)
+[GitHub](https://github.com/SreethulKrishna) · [LinkedIn](https://www.linkedin.com/in/sreethul-krishna-6a470b227/) · [DEV Community](https://dev.to/sreethulkrishna) · [Medium](https://medium.com/@sreethulkrishna24) · [Peerlist](https://peerlist.io/sreethul24) · [Stack Overflow](https://stackoverflow.com/users/21952259/sreethul) · [PyPI](https://pypi.org/user/Sreethul24/)
 
 ## License
 © Sreethul Krishna. All rights reserved unless a license file is added.

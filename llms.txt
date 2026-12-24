@@ -1,0 +1,29 @@
+# Sreethul Krishna
+
+> Python and Django developer at Cybrosys Technologies, building HRMS and CRM software (Horilla), biometric device integrations, and open-source Python libraries. Based in Kozhikode, Kerala, India.
+
+Main portfolio page with About, Experience, Projects, Education and Contact sections.
+
+## Portfolio
+
+- [Portfolio home](https://sreethulkrishna.github.io/): overview, experience, skills, projects and contact details
+- [About](https://sreethulkrishna.github.io/#about): background and focus areas
+- [Contact](https://sreethulkrishna.github.io/#contact): how to reach me
+
+## Open-source Python libraries
+
+- [pycosec](https://sreethulkrishna.github.io/pycosec/): client for Matrix COSEC biometric devices (users, attendance, credentials, device settings). [PyPI](https://pypi.org/project/pycosec/), [GitHub](https://github.com/SreethulKrishna/pycosec)
+- [crosschexcloudapi](https://sreethulkrishna.github.io/crosschexcloudapi/): Anviz CrossChex Cloud API client (automatic tokens, pagination, attendance records). [GitHub](https://github.com/SreethulKrishna/crosschexcloudapi)
+- [pydahua](https://sreethulkrishna.github.io/pydahua/): Dahua biometric and access-control devices. [GitHub](https://github.com/SreethulKrishna/pydahua)
+- [pyetimeoffice](https://sreethulkrishna.github.io/pyetimeoffice/): ETimeOffice attendance APIs and punch records. [GitHub](https://github.com/SreethulKrishna/pyetimeoffice)
+
+## Elsewhere
+
+- [GitHub](https://github.com/SreethulKrishna)
+- [LinkedIn](https://www.linkedin.com/in/sreethul-krishna-6a470b227)
+- [DEV Community](https://dev.to/sreethulkrishna)
+- [Medium](https://medium.com/@sreethulkrishna24): articles on open-source CRM and Horilla
+- [Peerlist](https://peerlist.io/sreethul24)
+- [Stack Overflow](https://stackoverflow.com/users/21952259/sreethul)
+- [PyPI profile](https://pypi.org/user/Sreethul24/)
+
