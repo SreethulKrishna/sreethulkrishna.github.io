@@ -1,6 +1,6 @@
 # Sreethul Krishna
 
-> Python and Django developer at Cybrosys Technologies, building HRMS and CRM software (Horilla), biometric device integrations, and open-source Python libraries. Based in Kozhikode, Kerala, India.
+> Horilla developer and Python/Django software engineer at Cybrosys Technologies, on the Horilla HRMS and CRM team, building HRMS and CRM software (Horilla), biometric device integrations, and open-source Python libraries. Also deploys Django applications to production on Ubuntu servers (AWS, Hostinger) with Gunicorn, Nginx, systemd and Let's Encrypt. Based in Kozhikode, Kerala, India.
 
 Main portfolio page with About, Experience, Projects, Education and Contact sections.
 
